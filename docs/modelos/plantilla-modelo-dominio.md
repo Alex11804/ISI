@@ -8,6 +8,9 @@ Al crear el modelo a partir de esta plantilla, actualiza esta tabla con la versi
 
 ## 1 Propósito y alcance
 
+ Realizando el area de gestión de usuarios ya he sacado todo los 
+
+
 Indica las áreas ya representadas, las partes todavía pendientes y los límites del análisis. Conserva este documento y amplíalo conforme avance el modelo.
 
 ## 2 Fuentes y convenciones
